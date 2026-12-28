@@ -18,32 +18,14 @@ Exhibit Policy Division, National Science Museum
 
 ## Education
 
-**2015. 03 - 2018. 02**  
+**2006. 03 - 2018. 02**  
 Korea University of Technology and Education (KOREATECH), Cheonan, Republic of Korea  
-Dept. of Computer Science and Engineering (Ph.D)  
-Major Area : Medical digital simulation  
-Thesis : An analysis method of impingement syndrome based on shoulder motion for the pathogenesis of SLAP lesion  
-Advisor : Prof. Yoon Sang Kim
-
-**2012. 03 - 2014. 08**  
-Korea University of Technology and Education (KOREATECH), Cheonan, Republic of Korea  
-Dept. of Computer Science and Engineering (M.S)  
-Major Area : Medical digital simulation  
-Thesis : A study on CT image segmentations used for knee joint reconstruction using FEM  
-Advisor : Prof. Yoon Sang Kim
-
-**2006. 03 - 2012. 02**  
-Korea University of Technology and Education (KOREATECH), Cheonan, Republic of Korea  
-Dept. of Computer Science and Engineering (B.S)
-
-**2004. 03 - 2006. 02**  
-Asan High School, Asan, Republic of Korea
+Dept. of Computer Science and Engineering (B.S, M.S, Ph.D.)  
 
 ## Research interests
 
-- eXtended Reality (XR)
-- Virtual simulation based on medical digital twin
-- Software engineering for rehabilitation
+- Extended Reality (XR) and Medical Digital Twin–Based Simulation
+- Software Engineering for Rehabilitation
 
 ## Work experience
 
