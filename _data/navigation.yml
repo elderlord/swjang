@@ -8,5 +8,6 @@ main:
   - title: "Awards/Honors"
     url: /awards/
 
-  - title: "Demo"
-    url: /demo/
+  # Demo hidden for now (page kept in _pages/demo.md, published: false)
+  # - title: "Demo"
+  #   url: /demo/
