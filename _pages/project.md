@@ -4,6 +4,18 @@ title: "Project experience"
 author_profile: true
 ---
 
+**2023. 01 - 2023. 12**  
+(본부) 정책품목개발 및 보조기기연구개발지원센터 구축  
+*보건복지부 「노인·장애인 보조기기 연구개발」 사업 (1465039797), 국립재활원 — 참여연구원*
+
+**2022. 01 - 2022. 12**  
+(본부) 정책품목개발 및 보조기기연구개발지원센터 구축  
+*보건복지부 「노인·장애인 보조기기 연구개발」 사업 (1465035489), 국립재활원 — 참여연구원*
+
+**2021. 01 - 2021. 12**  
+(본부) 정책품목개발 및 보조기기연구개발지원센터 구축  
+*보건복지부 「노인·장애인 보조기기 연구개발」 사업 (1465033205), 국립재활원 재활연구소 — 참여연구원*
+
 **2020. 07 - 2020. 11**  
 스마트글래스와 스마트패드를 결합한 VR/AR 기반 작업 가이드 플랫폼 기술 개발  
 *This work was supported by "VR/AR content Production and Verification support program" through Chungnam Information Culture Technology Industry Agency(CTIA)*
